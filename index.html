@@ -1,0 +1,259 @@
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport"
+   content="width=device-width,
+   initial-scale=1.0">
+   <title> ANIMETOLOGY Portal-Karakter & 
+   Filosofi </title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com" />
+   
+   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+   
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+       
+
+</head>
+
+<body>
+<header> 
+  <!-- ===== NAVIGATION-BASE===== -->
+ <nav>
+    <a class="nav-logo" href="#home" id="navLogo">
+       Animetology</a>
+       
+    <!-- =====Nav-Wrapper===== -->
+    <div class="nav-wrapper">
+      
+      <!-- =====TRIGGER-MENU===== -->
+   <button class="icon-button">
+    <span class="material-symbols-outlined">menu</span>
+   </button>
+
+      <!-- ===== NAV-PANEL===== -->
+ <div class="nav-panel" id="navPanel">
+
+         <!--MAIN-NAVIGATION -->
+     <div class="nav-item">
+        <ul>
+         <li><a href="#menu" id="menu">Menu
+            </a></li>
+         <li><a href="#analisis" id="analisis">Analisis
+            </a></li>
+        <li><a href="#tentang" id="tentang">Tentang
+            </a></li>
+        </ul>
+     </div>
+     
+         <!--QUICK FILTER -->
+   <div class="filter-trigger-wrapper"> 
+   
+       <button class="dropdown-btn" id="trigger">
+             <span>Archetype</span>
+             <span id="arrowIcon">▼</span>
+        </button>
+
+          <!--QUICK-DROPDOWN-->
+      <div class="quick-filter">
+        
+
+        <button class="dropdown-item" data-filter="hero">Hero
+        </button>
+        <button class="dropdown-item" data-filter="antihero">Anti Hero
+        </button>
+        <button class="dropdown-item" data-filter="villain">Villain
+        </button>
+        
+          </div>
+        </div>
+     </div>
+     
+   </div>
+   
+  </nav>
+</header>
+
+   <!-- ===== HERO SECTION===== -->
+   <main>
+    <section class="hero-section" id="hero">
+      <p class="hero-tag">
+      - Portal Filosofi Anime -</p>
+      <h1 class="hero-title">
+        Anime <span class="hero-span">
+         Tology</span>
+      </h1> 
+      <p class="hero-text">Sebuah arsip karakter, lore, dan filosofi — di mana setiap tokoh adalah cermin dari kondisi manusia.</p>
+      <button class="hero-find"
+         >Jelajahi Karakter
+      </button>
+    </section>
+    
+   <!--filter tabs karakter -->
+  <section id="hero-find">
+    
+  <div class="section-header">
+    <h2 class="section-title">Karakter</h2>
+  <p class="section-tag">Arsip Karakter</p>
+ </div>
+    
+     <div class="filter-tabs-wrapper" id="filter-tabs">
+         <button class="filter-tabs" data-filter="semua">
+           Semua</button>
+         <button class="filter-tabs" data-filter="hero">
+           Hero</button>
+         <button class="filter-tabs" data-filter="antihero">
+           Anti Hero</button>
+        <button class="filter-tabs" data-filter="villain">
+           Villain</button>
+     </div>
+     
+      <!-- RESULT SECTION -->
+    <div class="char-grid"  id="charGrid">
+    
+    
+    
+  
+   </div>
+ </section>
+
+ <!-- =====LORE===== -->
+ <section id="lore">
+
+<div class="wrapper-lore">
+  
+  <div class="section-header">
+   <h2 class="section-title">lore</h2>
+   <p class="section-tag">02—mitologi</p>
+  </div>
+  
+  <div class="lore-intro">
+  Setiap anime punya dunia unik dengan cerita dan aturannya sendiri. Di sini, kita kupas tema besar yang menghubungkan semua karakter dan perjalanan ceritanya.
+  </div>
+  
+  
+  
+  <div class="lore-theme">
+    <div class="lore-title">01 — Will to Power</div>
+    <div class="lore-decs">Dorongan untuk jadi lebih kuat dan mengubah dunia, apapun risikonya.</div>
+  </div>
+  
+  <div class="lore-theme">
+    <div class="lore-title">02 — Hero & Shadow</div>
+    <div class="lore-decs">Setiap orang punya sisi terang dan gelap. Keduanya saling membentuk.</div>
+  </div>
+  
+ <div class="lore-theme">
+    <div class="lore-title">03 — Tragedi & Penebusan</div>
+    <div class="lore-decs">Kesalahan dan kehilangan sering jadi awal perubahan terbesar.</div>
+  </div>
+  
+  <div class="lore-theme">
+    <div class="lore-title">04 — Tatanan & Kekacauan</div>
+    <div class="lore-decs">Dunia selalu berada di antara keteraturan dan kehancuran.</div>
+  </div>
+  
+  <div class="lore-theme">
+    <div class="lore-title">05 — Identitas & Topeng</div>
+    <div class="lore-decs">Siapa diri kita yang sebenarnya, saat tidak ada yang melihat?.</div>
+  </div>
+  
+</div>
+ </section>
+ 
+ <section id="analisis">
+   
+  <div class="section-header">
+    <h2 class="section-title">Analisis</h2>
+     <p class="section-tag">04 — Insight</p>
+   </div>
+   
+  <div class="analysis-wrapper">
+    
+   <div class="analysis-card">
+     <h3 class="analysis-title">Psikologi Karakter</h3>
+     <span class="analysis-icon">⚖️</span>
+     <p class="analysis-desc">Bedah kepribadian lewat lensa Jung, Freud, dan teori motivasi. Mengapa villain bisa lebih menarik dari hero?</p>
+     </div>
+     
+     <div class="analysis-card">
+     <h3 class="analysis-title">Narasi Sejarah</h3>
+     <span class="analysis-icon">📜</span>
+     <p class="analysis-desc">Apa yang berubah lebih dulu: ceritanya, atau cara kita melihat dunia? Perjalanan anime dari masa ke masa bukan sekadar evolusi visual — tapi evolusi cara berpikir.</p>
+      </div>
+      
+      <div class="analysis-card">
+     <h3 class="analysis-title">Filsafat & Simbol</h3>
+     <span class="analysis-icon">🔮</span>
+     <p class="analysis-desc">Topeng
+      Bukan sekadar penyamaran, tapi bentuk kompromi antara siapa kita dan siapa yang dunia bisa terima.</p>
+      </div>
+   </div>
+   
+ </section>
+ 
+ <section id="tentang">
+   
+<div class="about-wrapper">
+    
+    
+  <div class="about-header">
+    <h2 class="about-title">Tentang</h2>
+    <p class="about-number">05 — About</p>
+  </div>
+  
+  
+ <blockquote class="about-quote">
+    Anime bukan sekadar cerita —
+    ia adalah cermin <em>realitas yang
+    dipoles imajinasi</em>
+    dan luka yang diam-diam kita pahami.
+ </blockquote>
+    
+      <p class="about-body">
+      Animetology lahir dari keyakinan bahwa setiap karakter yang kita kagumi menyimpan kebenaran tentang diri kita sendiri. Portal ini bukan sekadar database — melainkan sebuah arsip filosofis yang mencoba menjawab: <em>apa yang membuat sebuah karakter benar-benar hidup?</em>
+    </p>
+     
+
+</div>
+ </section>
+ <!-- ===== CHARACTER MODAL===== -->
+ <div class="karakter-modal" 
+         id="karakterModal">
+      <div class="modal">
+        <button class="button-closed">
+           ✕</button>
+          <!--kerangka karakter -->
+      <div class="modal-tag" id="modalTag"></div>
+      <div class="modal-name" id="modalName"></div>
+      <div class="modal-quote" id="modalQuote"
+        ></div>
+          <!--tittle karakter -->
+    <div class="modal-title-character">
+      <h4 class="modal-background-character">Latar Belakang</h4>
+      <p class="modal-body" id="modalbackground"></p>
+             <!--barier -->
+      <h4 class="modal-section-title">
+        Filosofi Karakter</h4>
+      <p class="modal-body" id
+        ="modalfilosofi"></p>
+     </div>
+     
+       </div>
+     </div>
+
+   </main>
+    
+    <footer>
+       <div class="logo">ANIMETOLOGY</div>
+      <p> Portal Karakter & Filosofi Anime· Semua konten adalah analisis independen</p>
+    </footer>
+     
+    <script src="data.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="render.js" defer></script>
+
+    
+  </body>
+</html>
